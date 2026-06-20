@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Code Scanner</string>
+    <string name="scanner_title">Code scanner</string>
+    <string name="torch_on">Turn flashlight on</string>
+    <string name="torch_off">Turn flashlight off</string>
+    <string name="permission_title">Camera access required</string>
+    <string name="permission_message">Allow camera access to scan codes in real time.</string>
+    <string name="grant_permission">Grant permission</string>
+    <string name="open_web_view">Open link</string>
+    <string name="web_view_retry">Try again</string>
+    <string name="web_view_no_internet_title">No internet connection</string>
+    <string name="web_view_no_internet_message">Please turn on internet access and try again.</string>
+    <string name="web_view_generic_error_title">Page unavailable</string>
+    <string name="web_view_generic_error_message">The page could not be loaded right now.</string>
+    <string name="open_network_settings">Open network settings</string>
+    <string name="back_to_scanner">Back to scanner</string>
+    <string name="details_section_title">Details</string>
+    <string name="no_app_available_for_action">No app is available to handle this action.</string>
+    <string name="no_sms_app_available">No messaging app is available on this device.</string>
+    <string name="no_contacts_app_available">No contacts app is available on this device.</string>
+    <string name="no_wifi_app_available">No Wi-Fi settings app is available on this device.</string>
+    <string name="join_wifi_network">Join Wi-Fi network</string>
+    <string name="open_wifi_settings">Open Wi-Fi settings</string>
+    <string name="add_to_contacts">Add to contacts</string>
+</resources>
